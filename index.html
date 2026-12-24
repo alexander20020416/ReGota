@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ReGota · Prototipo V1</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><svg width="35" height="39" viewBox="0 0 36 40"><path fill="#22745b" d="M18 0Q-13 35 17 39Q48 36 18 0"/><path fill="#c8efab" d="M17 34Q9 18 28 17Q28 29 17 34"/></svg>ReGota</strong><small>PROTOTIPO V1</small><button id="reset">↺  Reiniciar</button></header>
+<main><section id="stage"><div id="viewer"></div>
+<nav><button class="on">Exterior</button><button>Corte interno</button><button>Despiece</button></nav>
+<div id="labels"></div>
+<div id="tools"><button id="minus" aria-label="Alejar">−</button><button id="home" title="Centrar vista">⌖</button><button id="plus" aria-label="Acercar">+</button></div>
+<div id="hint">↔  Arrastra para girar 360°</div></section>
+<aside><div class="eyebrow">SIMULACIÓN DE RIEGO</div><h1>Riega y observa</h1>
+<p id="desc">Sigue el agua desde la tierra hasta el cajón y retíralo sin mover la maceta.</p>
+<div id="controls"><label for="dose">Agua de riego <b id="qty">300 ml</b></label><input id="dose" type="range" min="100" max="500" step="50" value="300"><div class="ends"><span>100 ml</span>500 ml</div>
+<button id="pour"><svg width="19" height="22" viewBox="0 0 20 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M10 2Q-6 22 10 22Q26 22 10 2Z"/></svg>Regar planta</button></div>
+<div class="card"><label>Depósito <small id="status" aria-live="polite">En posición</small></label>
+<div class="volume"><strong id="ml">0</strong> / 500 ml</div><div class="bar"><div id="fill"></div></div>
+<div class="ends"><span id="total">Aplicados · 0 ml</span><span id="drain">Drenados · 0 ml</span></div></div>
+<div class="row"><button id="pull">Extraer cajón</button><button id="empty">Vaciar</button></div>
+<p id="note" role="status"></p>
+<details><summary>¿Cómo se calcula el drenaje?</summary>Ejemplo didáctico. Se asigna al drenaje el 30 % de cada riego para visualizar el recorrido. En una maceta real depende del sustrato, la humedad previa y otros factores. El volumen recogido no equivale al ahorro. La malla retiene partículas y no purifica el agua.</details>
+</aside></main>
+<footer>ESCUELA POLITÉCNICA NACIONAL <span>Emprendimiento &nbsp; / &nbsp; Grupo 3</span></footer>
+<script src="three.js"></script><script src="app.js"></script></html>
